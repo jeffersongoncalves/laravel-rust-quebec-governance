@@ -1,0 +1,19 @@
+[package]
+name = "laravel-rust-quebec-governance"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Quebec Law 25 governance for Laravel for Rust: person in charge, governance policies, processing activities joined with declared personal information, gaps, and a privacy policy in English and French"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-quebec-governance"
+keywords = ["laravel", "quebec", "law-25", "privacy-policy", "governance"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust-quebec = { git = "https://github.com/jeffersongoncalves/laravel-rust-quebec" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
