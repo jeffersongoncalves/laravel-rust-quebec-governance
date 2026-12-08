@@ -18,8 +18,8 @@ Rust port of [jeffersongoncalves/laravel-quebec-governance](https://github.com/j
 
 ```toml
 [dependencies]
-laravel-rust-quebec = { git = "https://github.com/jeffersongoncalves/laravel-rust-quebec" }
-laravel-rust-quebec-governance = { git = "https://github.com/jeffersongoncalves/laravel-rust-quebec-governance" }
+laravel-rust-quebec = "0.1"
+laravel-rust-quebec-governance = "0.1"
 ```
 
 ```rust
